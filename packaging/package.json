@@ -1,0 +1,22 @@
+{
+  "name": "InventoryFramework",
+  "namespace": "gameknight963",
+  "community": "miside-zero",
+  "website": "https://github.com/Gameknight963/InventoryFramework",
+  "description": "InventoryFramework provides a data and event layer for inventory management. Designed to be consumed by a separate UI assembly as it has no UI of its own.",
+  "projects": [
+    "InventoryFramework.csproj"
+  ],
+  "versionSource": "Core.cs",
+  "versionPattern": "MelonInfo\\([^,]+,\\s*\"[^\"]+\",\\s*\"(\\d+\\.\\d+\\.\\d+)\"",
+  "readme": "packaging/README.md",
+  "dependencies": [
+    "LavaGang-MelonLoader-0.7.3"
+  ],
+  "files": [
+    {
+      "source": "bin/Release/net472/InventoryFramework.dll",
+      "destination": "Mods/InventoryFramework.dll"
+    }
+  ]
+}
