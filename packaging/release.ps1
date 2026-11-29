@@ -48,7 +48,7 @@ function Invoke-Gh {
 
 function Get-LivePackage {
     try {
-        return Invoke-RestMethod "https://thunderstore.io/api/experimental/package/$($config.namespace)/$($config.name)/"
+        return Invoke-RestMethod "https://thunderstore.io/api/experimental/package/$($config.namespace)/$($config.name)/?check=$([guid]::NewGuid().ToString('N'))"
     } catch {
         $response = $_.Exception.PSObject.Properties['Response']
         if ($response -and $response.Value -and [int]$response.Value.StatusCode -eq 404) { return $null }
